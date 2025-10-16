@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/estilo.css">
+    <title>Formulario</title>
+</head>
+<header><h1>Formulario</h1></header>
+
+    <main>
+        <label for="nombre">Nombre: </label>
+        <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" placeholder="Ingresa tu correo">
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" min="1" max="99" placeholder="Ingresa tu edad">
+
+        <label for="pais">Pais: </label>
+        <select  id="pais">
+            <option value="opcion">Selecciona tu pais</option>
+            <option value="mexico">Mexico</option>
+            <option value="canada">Canada</option>
+            <option value="francia">Francia</option>
+        </select>
+        <button id="btnAceptar">Aceptar</button>
+        <div id="resultado"></div>
+        <script src="app/App.js"></script>
+
+    </main>
+    
+
+</html>
